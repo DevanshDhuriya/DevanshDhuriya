@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=devanshdhuriya&label=Profile%20views&color=0e75b6&style=flat" alt="devanshdhuriya" /> </p>
 
-- 💬 Ask me about React **React,JS and Python**
+- 💬 Ask me about **React,JS and Python**
 
 - 📫 How to reach me **devanshdluffy13@gmail.com**
 
